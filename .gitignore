@@ -1,0 +1,18 @@
+# Secrets & Environment Variables
+.env
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Data Caches & Embeddings
+data/embeddings/
+data/qdrant_db/
+data/raw/*.pdf
+
+# IDE & OS Settings
+.vscode/
+.idea/
+.DS_Store
